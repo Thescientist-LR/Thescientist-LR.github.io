@@ -125,7 +125,7 @@
         </div>
         <div class="chips" style="margin-top:26px">
           <a class="btn btn-primary" href="#work">Explore my projects ↓</a>
-          <a class="btn btn-ghost" href="mailto:tipraiseolub@gmail.com?subject=Data%20analyst%20role%20%E2%80%94%20portfolio">Email me ↗</a>
+          <a class="btn btn-ghost" href="/cdn-cgi/l/email-protection#90e4f9e0e2f1f9e3f5fffce5f2d0f7fdf1f9fcbef3fffdafe3e5f2faf5f3e4add4f1e4f1b5a2a0f1fef1fce9e3e4b5a2a0e2fffcf5b5a2a0b5d5a2b5a8a0b5a9a4b5a2a0e0ffe2e4f6fffcf9ff">Email me ↗</a>
         </div>
       </div>
 
@@ -193,7 +193,7 @@
           <div class="card-top"><span class="badge">Shipped · Nov 2026</span></div>
           <h3>Personal Budget &amp; Subscription Audit</h3>
           <p class="question">Where is a monthly budget leaking, and which recurring charges can be cut?</p>
-          <p class="result">We're building this one <strong>together, one SQL query at a time</strong>. The question, the tables and every finding get written up as we go — nothing is pre-decided and no numbers are published until we've both checked them.</p>
+          <p class="result"><strong>938</strong> anonymised transactions, <strong>8 executed SQL files</strong> and a 132-row month × category grid in which <strong>45 zeros are real, not missing</strong>. The strict answer to the question is <strong>"no"</strong> — the dataset has no budget, usage or merchant-value column, so a savings figure could not be computed, only invented. Recurring cost on a regular month: <strong>661.09</strong>.</p>
           <div class="tags"><span class="tag">SQL</span><span class="tag">SQLite</span><span class="tag">Python</span></div>
           <div class="actions">
             <a class="btn btn-primary" href="https://public.tableau.com/app/profile/tioluwani.olubowale/viz/PersonalBudgetSubscriptionAuditJan-Nov2025/PersonalBudgetSubscriptionAuditJanNov2025" target="_blank" rel="noopener">Open the live dashboard ↗</a>
@@ -204,7 +204,53 @@
         </article>
 
       </div>
-      <p class="note">Filters show the tools used in each investigation. Two real-world business investigations are planned for December.</p>
+      <p class="note">Filters show the tools used in the four investigations above.</p>
+    </div>
+  </section>
+
+  <!-- EARLIER WORK: practice and reference projects, shown smaller and labelled honestly -->
+  <section id="more">
+    <div class="wrap">
+      <div class="eyebrow">Also on GitHub</div>
+      <h2>Practice and reference work</h2>
+      <p class="muted" style="max-width:70ch">Older projects on practice datasets. They are here because the method is worth showing, not because the business finding is — and each README says so on the first screen.</p>
+
+      <div class="cards" style="margin-top:28px">
+
+        <article class="card">
+          <div class="card-top"><span class="badge">Practice dataset</span></div>
+          <h3>Retail Analytics Capstone — RFM, cohorts and margin</h3>
+          <p class="question">Which customers are worth keeping, and which categories actually carry the margin?</p>
+          <p class="result">36 months and <strong>50,000 orders</strong>: <strong>64.86m revenue at 42.5% margin</strong>. RFM segmentation put <strong>6.19m of historic revenue in the Lost segment</strong> and 181 customers At Risk — the ones still reachable. Chairs carried the thinnest margin of any line at 35.9%.</p>
+          <div class="tags"><span class="tag">Power BI</span><span class="tag">RFM</span><span class="tag">Cohort analysis</span></div>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://github.com/Thescientist-LR/Data-Analytics-End-To-End-Capstone" target="_blank" rel="noopener">Repository ↗</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top"><span class="badge">Practice dataset</span></div>
+          <h3>Retail Sales Analysis — does discounting pay?</h3>
+          <p class="question">Which categories and channels drive revenue, and does discounting actually move the basket?</p>
+          <p class="result"><strong>12,575 transactions</strong>, <strong>1.47m revenue</strong>. All eight categories sit within <strong>16%</strong> of each other, and discounted baskets averaged <strong>130.72 against 130.13</strong> at full price — a 0.5% difference, which is noise. The rate is never recorded, only a yes/no flag, so the cost of discounting cannot be computed.</p>
+          <div class="tags"><span class="tag">pandas</span><span class="tag">Excel</span><span class="tag">Data cleaning</span></div>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://github.com/Thescientist-LR/retail-sales-analysis" target="_blank" rel="noopener">Repository ↗</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top"><span class="badge">Reference project</span></div>
+          <h3>Advanced SQL — star schema and window functions</h3>
+          <p class="question">What does a proper star schema buy you over one flat table?</p>
+          <p class="result">A runnable warehouse: 12 customers, 160 orders and <strong>five analytical queries</strong> built on DENSE_RANK, LAG, ROW_NUMBER and NTILE — plus a runner script, so every figure in the README reproduces with <code>python run_queries.py</code>.</p>
+          <div class="tags"><span class="tag">SQL</span><span class="tag">Star schema</span><span class="tag">Window functions</span></div>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://github.com/Thescientist-LR/Advanced-SQL-Analytics-StarSchema" target="_blank" rel="noopener">Repository ↗</a>
+          </div>
+        </article>
+
+      </div>
     </div>
   </section>
 
@@ -214,10 +260,9 @@
         <div class="eyebrow">Contact</div>
         <h2>Open to data analysis roles from December 2026.</h2>
         <p class="muted">Every project above ships with its notebook, source data, dashboard and a README that explains how to reproduce it. If you want to check the working rather than just the headline, start there.</p>
-        <p class="muted">Also open to small freelance work — dashboards, data cleaning, reporting. One email is enough to find out if I can help.</p>
       </div>
       <div class="contact-list">
-        <a href="mailto:tipraiseolub@gmail.com"><span>Email · tipraiseolub@gmail.com</span><span>↗</span></a>
+        <a href="/cdn-cgi/l/email-protection#b9cdd0c9cbd8d0cadcd6d5ccdbf9ded4d8d0d597dad6d4"><span>Email · <span class="__cf_email__" data-cfemail="d7a3bea7a5b6bea4b2b8bba2b597b0bab6bebbf9b4b8ba">[email&#160;protected]</span></span><span>↗</span></a>
         <a href="https://www.linkedin.com/in/tioluwani-olubowale/" target="_blank" rel="noopener"><span>LinkedIn · Tioluwani Olubowale</span><span>↗</span></a>
         <a href="https://github.com/Thescientist-LR?tab=repositories" target="_blank" rel="noopener"><span>GitHub · Thescientist-LR</span><span>↗</span></a>
       </div>
@@ -231,9 +276,10 @@
   <span>Portable copy · built in Arena · no external fonts or trackers</span>
 </footer>
 
-<script>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
   const filters = document.querySelectorAll('.filter');
-  const cards = document.querySelectorAll('.card');
+  const cards = document.querySelectorAll('#cards .card');
+  const moreSection = document.getElementById('more');
   filters.forEach(btn => btn.addEventListener('click', () => {
     filters.forEach(b => b.classList.remove('active'));
     btn.classList.add('active');
@@ -242,7 +288,9 @@
       const tags = card.dataset.tags.split(' ');
       card.style.display = (f === 'all' || tags.includes(f)) ? 'flex' : 'none';
     });
+    if (moreSection) moreSection.style.display = (f === 'all') ? '' : 'none';
   }));
 </script>
-</body>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"1954b47c125f43f8b4338b3c4f804e4f","spa":2}' crossorigin="anonymous"></script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a63339209e5fa0cb',t:'MTc5NjEzOTk3MA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a63339209e5fa0cb',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 </html>
