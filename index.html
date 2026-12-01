@@ -47,6 +47,12 @@
   .portrait img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(1.02)}
   .portrait .caption{position:absolute;bottom:12px;left:12px;right:12px;font-size:11px;
                      color:var(--muted);background:rgba(8,11,9,.72);padding:8px 10px;border-radius:8px}
+  .offers{list-style:none;padding:0;margin:12px 0 0;display:grid;gap:9px}
+  .offers li{font-size:14px;color:#dbe6d7;padding-left:24px;position:relative}
+  .offers li:before{content:"—";position:absolute;left:0;color:var(--lime)}
+  .hire{font-size:14px;color:var(--muted);margin:16px 0 0;max-width:56ch}
+  .hire b{color:#dbe6d7;font-weight:600}
+  .role{font-family:var(--mono,monospace);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--lime);margin:0 0 18px}
   .chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
   .chip{font-size:12px;padding:6px 11px;border-radius:999px;border:1px solid var(--line);
         background:var(--panel);color:#dbe6d7}
@@ -94,6 +100,7 @@
     <nav class="nav-links">
       <a href="#about">About</a>
       <a href="#work">Selected Investigations</a>
+      <a href="#more">Also on GitHub</a>
       <a href="#contact">Contact</a>
     </nav>
     <a class="btn btn-primary" href="https://github.com/Thescientist-LR?tab=repositories" target="_blank" rel="noopener">GitHub ↗</a>
@@ -108,8 +115,30 @@
       <div>
         <div class="eyebrow">Tioluwani Olubowale · <span class="alias">The Scientist</span></div>
         <h1>Data analysis you can<br>check, question and reuse.</h1>
-        <p class="lead">I'm a Computer Science student at the University of Ibadan with a focus on data analysis.</p>
-        <p class="muted">I clean messy records, answer a specific business question, then build a dashboard and a short brief that says what the evidence supports — and what it doesn't. My published work covers sports payrolls, tech layoffs and hospital appointment no-shows; I'm now exploring machine learning, data science and SQL-heavy analysis so each project proves a different skill.</p>
+        <p class="role">Data Analyst | Business Intelligence | SQL | Python | Data Storytelling</p>
+
+        <p class="muted">I'm a Computer Science student at the University of Ibadan building practical data analytics solutions that help people make better, evidence-based decisions.</p>
+
+        <p class="muted">I take raw, messy data and turn it into actionable insight through data cleaning, exploratory analysis, SQL querying, visualization, dashboard development, and clear analytical reporting.</p>
+
+        <p class="muted">My projects explore real-world questions across sports, workforce trends, technology, and healthcare—from analyzing sports payrolls and tech layoffs to investigating hospital appointment no-shows. Each project is designed to go beyond charts and numbers: identify the problem, examine the evidence, uncover meaningful patterns, and communicate what the findings do—and do not—support.</p>
+
+        <p class="muted">I'm expanding my capabilities in SQL, Python, data science, machine learning, and business intelligence, with a focus on building analytical solutions that are practical, transparent, reproducible, and useful.</p>
+
+        <div class="label">What I can help with</div>
+        <ul class="offers">
+          <li>Data cleaning and preparation</li>
+          <li>Exploratory data analysis (EDA)</li>
+          <li>SQL-based data querying and analysis</li>
+          <li>Dashboard development and data visualization</li>
+          <li>Business and operational data insights</li>
+          <li>Research-driven analytical reports</li>
+          <li>Data-driven problem investigation</li>
+        </ul>
+
+        <p class="hire">I'm open to internship opportunities, freelance analytics projects, research collaborations, and opportunities to help organizations make sense of their data.</p>
+
+        <p class="hire"><b>My approach:</b> Understand the question. Clean the data. Test the evidence. Communicate the insight. Support better decisions.</p>
 
         <div class="label">Skills</div>
         <div class="chips">
@@ -125,7 +154,7 @@
         </div>
         <div class="chips" style="margin-top:26px">
           <a class="btn btn-primary" href="#work">Explore my projects ↓</a>
-          <a class="btn btn-ghost" href="/cdn-cgi/l/email-protection#90e4f9e0e2f1f9e3f5fffce5f2d0f7fdf1f9fcbef3fffdafe3e5f2faf5f3e4add4f1e4f1b5a2a0f1fef1fce9e3e4b5a2a0e2fffcf5b5a2a0b5d5a2b5a8a0b5a9a4b5a2a0e0ffe2e4f6fffcf9ff">Email me ↗</a>
+          <a class="btn btn-ghost" href="/cdn-cgi/l/email-protection#17637e6765767e6472787b627557707a767e7b3974787a286462757d7274632a537663763225277679767b6e646332252765787b72322527325225322f27322e233225276778656371787b7e78">Email me ↗</a>
         </div>
       </div>
 
@@ -262,7 +291,7 @@
         <p class="muted">Every project above ships with its notebook, source data, dashboard and a README that explains how to reproduce it. If you want to check the working rather than just the headline, start there.</p>
       </div>
       <div class="contact-list">
-        <a href="/cdn-cgi/l/email-protection#b9cdd0c9cbd8d0cadcd6d5ccdbf9ded4d8d0d597dad6d4"><span>Email · <span class="__cf_email__" data-cfemail="d7a3bea7a5b6bea4b2b8bba2b597b0bab6bebbf9b4b8ba">[email&#160;protected]</span></span><span>↗</span></a>
+        <a href="/cdn-cgi/l/email-protection#44302d3436252d37212b283126042329252d286a272b29"><span>Email · <span class="__cf_email__" data-cfemail="186c71686a79716b7d77746d7a587f75797174367b7775">[email&#160;protected]</span></span><span>↗</span></a>
         <a href="https://www.linkedin.com/in/tioluwani-olubowale/" target="_blank" rel="noopener"><span>LinkedIn · Tioluwani Olubowale</span><span>↗</span></a>
         <a href="https://github.com/Thescientist-LR?tab=repositories" target="_blank" rel="noopener"><span>GitHub · Thescientist-LR</span><span>↗</span></a>
       </div>
@@ -291,6 +320,6 @@
     if (moreSection) moreSection.style.display = (f === 'all') ? '' : 'none';
   }));
 </script>
-<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"1954b47c125f43f8b4338b3c4f804e4f","spa":2}' crossorigin="anonymous"></script>
-<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a63339209e5fa0cb',t:'MTc5NjEzOTk3MA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a63339209e5fa0cb',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a634a2ead90e009e',t:'MTc5NjE1NDc4OQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a634a2ead90e009e',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"1954b47c125f43f8b4338b3c4f804e4f","spa":2}' crossorigin="anonymous"></script>
+</body>
 </html>
