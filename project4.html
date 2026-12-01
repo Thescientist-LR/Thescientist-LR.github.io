@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Project 4 · Build journal | The Scientist</title>
+<style>
+:root{--bg:#0c0f0d;--panel:#141a16;--line:rgba(255,255,255,.10);--text:#eef4e9;--muted:#9aa89c;--lime:#c3f53c;--orange:#ff9a5a}
+*{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.65}
+.wrap{max-width:840px;margin:0 auto;padding:0 24px} a{color:var(--lime);text-decoration:none}
+header{border-bottom:1px solid var(--line);padding:20px 0} .back{font-size:13px;font-weight:700}
+section{padding:42px 0;border-bottom:1px solid var(--line)}
+.eyebrow{color:var(--lime);font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:800}
+h1{font-size:clamp(28px,4.4vw,42px);line-height:1.12;margin:14px 0;letter-spacing:-.03em}
+h2{font-size:22px;margin:8px 0 12px} .lead{font-size:17px;color:#dbe6d7}
+.muted{color:var(--muted)}
+.badge{display:inline-block;font-size:10px;letter-spacing:.14em;text-transform:uppercase;font-weight:800;padding:5px 10px;border-radius:999px;border:1px solid rgba(255,154,90,.4);color:var(--orange)}
+blockquote{margin:18px 0;padding:16px 20px;border-left:3px solid var(--lime);background:var(--panel);border-radius:0 12px 12px 0;color:#dbe6d7;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:18px 0}
+th,td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--line)}
+th{color:var(--muted);font-size:10px;letter-spacing:.1em;text-transform:uppercase}
+tr.current td{color:var(--lime)} .soon{color:var(--muted)}
+ol{padding-left:20px} li{margin:8px 0}
+footer{padding:26px 0;color:var(--muted);font-size:12px}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="back" href="index.html">← Back to portfolio</a></div></header>
+<main class="wrap">
+
+<section>
+  <span class="badge">Building now · step 6 of 6</span>
+  <div class="eyebrow" style="margin-top:18px">Project 04 · SQL · SQLite · Python</div>
+  <h1>Personal Budget &amp; Subscription Audit</h1>
+  <p class="lead">This one is being built in public, one query at a time.</p>
+  <p class="muted">Projects 1–3 taught me to explain <em>why</em> each step exists before running it, to write down every finding as it appears, and to keep asking whether the work still answers the original question. Project 4 follows that rhythm. No results are published here until we've both checked them.</p>
+</section>
+
+<section>
+  <h2>The question we're starting from</h2>
+  <blockquote>Where is a monthly budget leaking, and which recurring charges can be cut without losing anything of value?</blockquote>
+  <p class="muted">It is answerable with SQL alone, it ends in a decision rather than a chart, and it naturally forces joins, aggregation, CTEs, CASE expressions and a window function. That is why it is the SQL project.</p>
+</section>
+
+<section>
+  <h2>Build stages</h2>
+  <table>
+    <tr><th>Stage</th><th>What we do</th><th>Status</th></tr>
+    <tr><td>1</td><td>Agree the question, the data source and the SQL environment</td><td>Complete</td></tr>
+    <tr><td>2</td><td>Design the tables, load the first rows, sanity-check them</td><td>Complete</td></tr>
+    <tr><td>3</td><td>First query: planned vs actual by category</td><td>Complete</td></tr>
+    <tr><td>4</td><td>Month-over-month change</td><td>Complete</td></tr>
+    <tr><td>5</td><td>Subscription audit and undeclared recurring charges</td><td>Complete</td></tr>
+    <tr class="current"><td>6</td><td>Dashboard, README, GitHub, portfolio card</td><td>In progress — dashboard built</td></tr>
+  </table>
+  <p class="muted"><a href="https://colab.research.google.com/drive/1fcUWYuge9MG2QLVsrAi_jBDsItZoy-bC" target="_blank" rel="noopener">Open the notebook in Colab ↗</a> — 30 cells, every figure traceable to one SQL view. The analysis, the findings and the conclusion are finished; Stage 6 is packaging.</p>
+</section>
+
+<section>
+  <h2>The dashboard</h2>
+  <p class="muted"><a href="https://github.com/Thescientist-LR/personal-budget-subscription-audit" target="_blank" rel="noopener">Code and SQL on GitHub ↗</a> — notebook, the eight SQL files, the BI-ready tables, the Tableau data source and the build scripts.</p>
+  <p class="muted"><a href="https://public.tableau.com/app/profile/tioluwani.olubowale/viz/PersonalBudgetSubscriptionAuditJan-Nov2025/PersonalBudgetSubscriptionAuditJanNov2025" target="_blank" rel="noopener">Open the published Tableau Public dashboard ↗</a> — five views on one page: monthly outflow split by class, the consumption trend against a typical month, a category × month heatmap, the seven recurring candidates, and the three headline numbers.</p>
+  <p class="muted"><a href="project4-dashboard.html">Open the dashboard ↗</a> — one HTML file, inline SVG charts, no
+  CDN and no BI licence needed. Five views: monthly outflow split by class, the consumption trend, a
+  category × month heatmap against each category&#39;s own typical month, the recurring-candidate bars, and the
+  composition of the account. Every caption repeats the limits: no budget column, no merchant column, ±20% noise,
+  and 661.09 BYN is a cost rather than a saving.</p>
+  <p class="muted">For Power BI, Tableau or Looker Studio the tables are already exported at the right grain —
+  a 938-row classified fact table, an 11-row monthly cash-flow table, a 132-row month × category grid and a
+  12-row category summary. <code>exports/</code> in the workspace; the steps for each tool are in
+  <code>BI-GUIDE.md</code>. Nothing is claimed as published there.</p>
+</section>
+
+<section>
+  <h2>How each step goes</h2>
+  <ol>
+    <li>One small step is proposed, with an explanation of why it exists and how its numbers will be calculated.</li>
+    <li>The cell or query is run, and the output is read together.</li>
+    <li>The finding is written down immediately, in plain language.</li>
+    <li>Only then do we ask: <em>are we still in line with the goal of the analysis?</em></li>
+  </ol>
+  <p class="muted">If a step is confusing, it gets rewritten from scratch rather than patched. Readable labels beat clever ones.</p>
+</section>
+
+</main>
+<footer class="wrap">© 2026 Tioluwani Olubowale · The Scientist · Build journal, not results</footer>
+</body>
+</html>

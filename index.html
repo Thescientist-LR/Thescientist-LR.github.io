@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tioluwani Olubowale — The Scientist | Data Analysis Portfolio</title>
+<meta name="description" content="Portfolio of Tioluwani Olubowale (The Scientist): SQL, Python, Tableau and Power BI investigations into payroll, layoffs and appointment no-shows.">
+<style>
+  :root{
+    --bg:#0c0f0d; --panel:#141a16; --panel-2:#1a221c; --line:rgba(255,255,255,.10);
+    --text:#eef4e9; --muted:#9aa89c; --lime:#c3f53c; --lime-dim:#8fb02c;
+    --orange:#ff9a5a; --blue:#7cc0ff; --radius:18px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--text);
+       font-family:ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+       line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+  header{position:sticky;top:0;z-index:20;background:rgba(12,15,13,.88);
+         backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:70px;gap:20px}
+  .brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.14em;font-size:13px}
+  .mark{display:grid;place-items:center;width:36px;height:36px;border-radius:10px;
+        background:var(--lime);color:#10140d;font-weight:900;letter-spacing:-.05em;font-size:15px}
+  .nav-links{display:flex;gap:26px;font-size:13px;color:var(--muted)}
+  .nav-links a:hover{color:var(--lime)}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:999px;
+       font-size:13px;font-weight:700;border:1px solid var(--line);transition:.18s ease}
+  .btn:hover{transform:translateY(-2px);border-color:var(--lime)}
+  .btn-primary{background:var(--lime);color:#10140d;border-color:var(--lime)}
+  .btn-primary:hover{background:#d6ff5c}
+  .btn-ghost{background:transparent;color:var(--text)}
+  section{padding:78px 0;border-bottom:1px solid var(--line)}
+  .eyebrow{color:var(--lime);font-size:12px;letter-spacing:.22em;text-transform:uppercase;font-weight:700}
+  h1{font-size:clamp(34px,5.2vw,58px);line-height:1.08;margin:16px 0 10px;letter-spacing:-.03em}
+  h2{font-size:clamp(26px,3.4vw,38px);margin:10px 0 8px;letter-spacing:-.02em}
+  h3{font-size:20px;margin:0 0 8px;letter-spacing:-.01em}
+  .alias{color:var(--lime)}
+  .lead{font-size:18px;color:#dbe6d7;max-width:640px}
+  .muted{color:var(--muted)}
+  .about-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center}
+  .portrait{position:relative;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+            background:var(--panel);aspect-ratio:4/5;display:grid;place-items:center}
+  .portrait svg{width:100%;height:100%;display:block}
+  .portrait img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(1.02)}
+  .portrait .caption{position:absolute;bottom:12px;left:12px;right:12px;font-size:11px;
+                     color:var(--muted);background:rgba(8,11,9,.72);padding:8px 10px;border-radius:8px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
+  .chip{font-size:12px;padding:6px 11px;border-radius:999px;border:1px solid var(--line);
+        background:var(--panel);color:#dbe6d7}
+  .chip.lime{border-color:rgba(195,245,60,.35);color:var(--lime);background:rgba(195,245,60,.06)}
+  .label{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-top:26px}
+  .filters{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 30px}
+  .filter{cursor:pointer;font:inherit;font-size:12px;font-weight:700;padding:8px 14px;border-radius:999px;
+          background:var(--panel);color:var(--muted);border:1px solid var(--line)}
+  .filter:hover{color:var(--text)}
+  .filter.active{background:var(--lime);border-color:var(--lime);color:#10140d}
+  .cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+  .card{background:linear-gradient(160deg,var(--panel),var(--panel-2));border:1px solid var(--line);
+        border-radius:var(--radius);padding:26px;display:flex;flex-direction:column;gap:14px}
+  .card-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+  .badge{font-size:10px;letter-spacing:.14em;text-transform:uppercase;font-weight:800;
+         padding:5px 9px;border-radius:999px;border:1px solid rgba(195,245,60,.35);color:var(--lime)}
+  .badge.wip{color:var(--orange);border-color:rgba(255,154,90,.4)}
+  .card .question{font-size:13px;color:var(--muted);font-style:italic;margin:0}
+  .card .result{font-size:14px;color:#dbe6d7;margin:0}
+  .card .result strong{color:var(--text)}
+  .tags{display:flex;flex-wrap:wrap;gap:6px}
+  .tag{font-size:11px;color:var(--muted);border:1px solid var(--line);padding:4px 8px;border-radius:6px}
+  .actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:6px}
+  .actions .btn{padding:8px 13px;font-size:12px}
+  .note{margin-top:22px;font-size:13px;color:var(--muted)}
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+  .contact-list{display:grid;gap:12px;margin-top:20px}
+  .contact-list a{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;
+                  border:1px solid var(--line);border-radius:12px;background:var(--panel);font-size:14px}
+  .contact-list a:hover{border-color:var(--lime)}
+  footer{padding:30px 0;color:var(--muted);font-size:12px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+  @media(max-width:820px){
+    .about-grid,.contact-grid,.cards{grid-template-columns:1fr}
+    .portrait{order:-1;max-width:320px}
+    section{padding:56px 0}
+    .nav-links{display:none}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><span class="mark">TS.</span><span>THE SCIENTIST</span></a>
+    <nav class="nav-links">
+      <a href="#about">About</a>
+      <a href="#work">Selected Investigations</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-primary" href="https://github.com/Thescientist-LR?tab=repositories" target="_blank" rel="noopener">GitHub ↗</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ABOUT ME IS THE FIRST SECTION (as requested on 25 Nov 2026) -->
+  <section id="about">
+    <div class="wrap about-grid">
+      <div>
+        <div class="eyebrow">Tioluwani Olubowale · <span class="alias">The Scientist</span></div>
+        <h1>Data analysis you can<br>check, question and reuse.</h1>
+        <p class="lead">I'm a Computer Science student at the University of Ibadan with a focus on data analysis.</p>
+        <p class="muted">I clean messy records, answer a specific business question, then build a dashboard and a short brief that says what the evidence supports — and what it doesn't. My published work covers sports payrolls, tech layoffs and hospital appointment no-shows; I'm now exploring machine learning, data science and SQL-heavy analysis so each project proves a different skill.</p>
+
+        <div class="label">Skills</div>
+        <div class="chips">
+          <span class="chip lime">Data cleaning</span><span class="chip lime">Exploratory analysis</span>
+          <span class="chip lime">Dashboard design</span><span class="chip lime">Predictive modelling</span>
+          <span class="chip lime">Model evaluation</span>
+        </div>
+        <div class="label">Tools I use</div>
+        <div class="chips">
+          <span class="chip">Python</span><span class="chip">pandas</span><span class="chip">Matplotlib</span>
+          <span class="chip">scikit-learn</span><span class="chip">SQL</span><span class="chip">Tableau</span>
+          <span class="chip">Power BI</span><span class="chip">Google Colab</span><span class="chip">GitHub</span>
+        </div>
+        <div class="chips" style="margin-top:26px">
+          <a class="btn btn-primary" href="#work">Explore my projects ↓</a>
+          <a class="btn btn-ghost" href="mailto:tipraiseolub@gmail.com?subject=Data%20analyst%20role%20%E2%80%94%20portfolio">Email me ↗</a>
+        </div>
+      </div>
+
+      <div class="portrait">
+        <img src="portrait.jpg" alt="Portrait of Tioluwani Olubowale"
+             width="760" height="950" loading="eager" decoding="async">
+      </div>
+    </div>
+  </section>
+
+  <!-- SELECTED INVESTIGATIONS: heading straight into filters and cards -->
+  <section id="work">
+    <div class="wrap">
+      <div class="eyebrow">Portfolio</div>
+      <h2>Selected Investigations</h2>
+
+      <div class="filters" id="filters">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="python">Python</button>
+        <button class="filter" data-filter="sql">SQL</button>
+        <button class="filter" data-filter="tableau">Tableau</button>
+        <button class="filter" data-filter="powerbi">Power BI</button>
+        <button class="filter" data-filter="ml">Machine Learning</button>
+      </div>
+
+      <div class="cards" id="cards">
+
+        <article class="card" data-tags="python tableau">
+          <div class="card-top"><span class="badge">Shipped · Nov 2026</span></div>
+          <h3>EPL Payroll Efficiency — Finding the Underdogs</h3>
+          <p class="question">Did clubs with smaller payrolls win more matches than their budgets suggested?</p>
+          <p class="result"><strong>6 of 10</strong> clubs below the £75.514m median and <strong>6 of 10</strong> above it beat the payroll-based wins benchmark. Wolves (+2.38) and Bournemouth (+2.27) stood out; Brentford had the lowest payroll per win (£3.99m).</p>
+          <div class="tags"><span class="tag">Python</span><span class="tag">pandas</span><span class="tag">Tableau</span><span class="tag">Sports</span></div>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://github.com/Thescientist-LR/epl-payroll-efficiency" target="_blank" rel="noopener">Explore the investigation ↗</a>
+            <a class="btn btn-ghost" href="https://public.tableau.com/app/profile/tioluwani.olubowale/viz/EPLPayrollEfficiencyFindingtheUnderdogs/EPLPayrollEfficiency?publish=yes" target="_blank" rel="noopener">Explore the dashboard ↗</a>
+          </div>
+        </article>
+
+        <article class="card" data-tags="python powerbi">
+          <div class="card-top"><span class="badge">Shipped · Nov 2026</span></div>
+          <h3>Tech Layoff and Hiring Trend Tracker</h3>
+          <p class="question">Which sectors lost the most jobs, and how did hiring move around those peaks?</p>
+          <p class="result">Hardware led with <strong>79,495 reported losses</strong> (Jun 2023 – Oct 2026). US durable-goods hiring recovered above baseline 14 months after the April 2025 peak; public companies accounted for <strong>338,249</strong> losses, the largest funding-stage group.</p>
+          <div class="tags"><span class="tag">Python</span><span class="tag">Power BI</span><span class="tag">Labour market</span></div>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://github.com/Thescientist-LR/tech-layoff-and-hiring-trend-tracker" target="_blank" rel="noopener">Explore the investigation ↗</a>
+            <a class="btn btn-ghost" href="https://github.com/Thescientist-LR/tech-layoff-and-hiring-trend-tracker/blob/main/Tech%20Layoff%20and%20Hiring%20Trend%20Tracker.pdf" target="_blank" rel="noopener">View the report ↗</a>
+          </div>
+        </article>
+
+        <article class="card" data-tags="python tableau ml">
+          <div class="card-top"><span class="badge">Shipped · Nov 2026</span></div>
+          <h3>Hospital Appointment No-Show Predictor</h3>
+          <p class="question">Can details known at booking time estimate whether a patient will miss the visit?</p>
+          <p class="result">Across <strong>110,521</strong> appointments the missed rate rose from <strong>4.65%</strong> same-day to <strong>33.00%</strong> at 31+ days. A logistic regression ranked four risk groups from 4.10% to 29.61% actual missed rate on later bookings.</p>
+          <div class="tags"><span class="tag">Python</span><span class="tag">scikit-learn</span><span class="tag">Tableau</span><span class="tag">Health</span></div>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://colab.research.google.com/drive/1YvZawthsyyMkwJ0ZhVAMxzekLoXqUd8w#scrollTo=qjmBU7b8EqAs" target="_blank" rel="noopener">Try the predictor in Colab ↗</a>
+            <a class="btn btn-ghost" href="https://github.com/Thescientist-LR/hospital-appointment-no-show-predictor" target="_blank" rel="noopener">Explore the investigation ↗</a>
+          </div>
+        </article>
+
+        <article class="card" data-tags="python sql">
+          <div class="card-top"><span class="badge">Shipped · Nov 2026</span></div>
+          <h3>Personal Budget &amp; Subscription Audit</h3>
+          <p class="question">Where is a monthly budget leaking, and which recurring charges can be cut?</p>
+          <p class="result">We're building this one <strong>together, one SQL query at a time</strong>. The question, the tables and every finding get written up as we go — nothing is pre-decided and no numbers are published until we've both checked them.</p>
+          <div class="tags"><span class="tag">SQL</span><span class="tag">SQLite</span><span class="tag">Python</span></div>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://public.tableau.com/app/profile/tioluwani.olubowale/viz/PersonalBudgetSubscriptionAuditJan-Nov2025/PersonalBudgetSubscriptionAuditJanNov2025" target="_blank" rel="noopener">Open the live dashboard ↗</a>
+            <a class="btn btn-ghost" href="https://github.com/Thescientist-LR/personal-budget-subscription-audit" target="_blank" rel="noopener">Repository ↗</a>
+            <a class="btn btn-ghost" href="project4.html">Follow the build →</a>
+            <a class="btn btn-ghost" href="https://github.com/Thescientist-LR?tab=repositories" target="_blank" rel="noopener">GitHub profile ↗</a>
+          </div>
+        </article>
+
+      </div>
+      <p class="note">Filters show the tools used in each investigation. Two real-world business investigations are planned for December.</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap contact-grid">
+      <div>
+        <div class="eyebrow">Contact</div>
+        <h2>Open to data analysis roles from December 2026.</h2>
+        <p class="muted">Every project above ships with its notebook, source data, dashboard and a README that explains how to reproduce it. If you want to check the working rather than just the headline, start there.</p>
+        <p class="muted">Also open to small freelance work — dashboards, data cleaning, reporting. One email is enough to find out if I can help.</p>
+      </div>
+      <div class="contact-list">
+        <a href="mailto:tipraiseolub@gmail.com"><span>Email · tipraiseolub@gmail.com</span><span>↗</span></a>
+        <a href="https://www.linkedin.com/in/tioluwani-olubowale/" target="_blank" rel="noopener"><span>LinkedIn · Tioluwani Olubowale</span><span>↗</span></a>
+        <a href="https://github.com/Thescientist-LR?tab=repositories" target="_blank" rel="noopener"><span>GitHub · Thescientist-LR</span><span>↗</span></a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="wrap">
+  <span>© 2026 Tioluwani Olubowale · The Scientist</span>
+  <span>Portable copy · built in Arena · no external fonts or trackers</span>
+</footer>
+
+<script>
+  const filters = document.querySelectorAll('.filter');
+  const cards = document.querySelectorAll('.card');
+  filters.forEach(btn => btn.addEventListener('click', () => {
+    filters.forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const f = btn.dataset.filter;
+    cards.forEach(card => {
+      const tags = card.dataset.tags.split(' ');
+      card.style.display = (f === 'all' || tags.includes(f)) ? 'flex' : 'none';
+    });
+  }));
+</script>
+</body>
+</html>
